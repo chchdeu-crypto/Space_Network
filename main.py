@@ -14,10 +14,10 @@ def attempt_transmission(packet):
             network.send(packet)
             print("worked")
             sended=True
-        except TemporalInterferenceError as error:
+        except TemporalInterferenceError:
             print("waiting Interference.." )
             time.sleep(2)
-        except DataCorruptedError as error:
+        except DataCorruptedError:
             print("data retraying, corruped..")
 network=SpaceNetwork(level=2)
 sat1=Satellite("sat1",100)
