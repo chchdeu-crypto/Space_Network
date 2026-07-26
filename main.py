@@ -25,9 +25,3 @@ sat2=Satellite("sat2",200)
 packet1=Packet("first message",sat1,sat2)
 attempt_transmission(packet1)   
         
-
-
-
-
-
-
